@@ -1,4 +1,4 @@
-# Brutus Compras Fácil — starter MVP
+select * from auth.users;# Brutus Compras Fácil — starter MVP
 
 Este repositório é uma **base inicial funcional**, não um produto pronto para venda. Inclui:
 - Frontend React + Vite responsivo/PWA básico.
